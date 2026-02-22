@@ -1,0 +1,9 @@
+flask
+transformers
+torch
+deep-translator
+textblob
+gtts
+scikit-learn
+nltk
+sentencepiece

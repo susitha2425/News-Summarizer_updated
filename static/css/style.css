@@ -1,0 +1,21 @@
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.card {
+    border-radius: 15px;
+}
+
+textarea {
+    border-radius: 10px !important;
+}
+
+button {
+    border-radius: 30px !important;
+}
+
+.navbar {
+    border-bottom: 3px solid #764ba2;
+}

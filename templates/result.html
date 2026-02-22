@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="animate__animated animate__fadeIn">
+
+<div class="card shadow p-4 mb-4">
+    <h4>📰 Generated Headline</h4>
+    <p>{{ headline }}</p>
+</div>
+
+<div class="card shadow p-4 mb-4">
+    <h4>📄 Summary</h4>
+    <p>{{ summary }}</p>
+</div>
+
+<div class="card shadow p-4 mb-4">
+    <h4>🌍 Translated Summary</h4>
+    <p>{{ translated }}</p>
+</div>
+
+<div class="card shadow p-4 mb-4">
+    <h4>📊 Analysis</h4>
+    <p><strong>Sentiment:</strong> {{ sentiment }}</p>
+    <p><strong>Category:</strong> {{ category }}</p>
+    <p><strong>Keywords:</strong> {{ keywords }}</p>
+</div>
+
+{% if audio %}
+<div class="card shadow p-4">
+    <h4>🔊 Listen to Summary</h4>
+    <audio controls class="w-100">
+        <source src="{{ audio }}" type="audio/mpeg">
+    </audio>
+</div>
+{% endif %}
+
+</div>
+
+{% endblock %}

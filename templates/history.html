@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>History</h2>
+
+{% for row in data %}
+<hr>
+<p><b>Summary:</b> {{ row[2] }}</p>
+<p><b>Sentiment:</b> {{ row[4] }}</p>
+<p><b>Category:</b> {{ row[5] }}</p>
+{% endfor %}
+
+{% endblock %}
